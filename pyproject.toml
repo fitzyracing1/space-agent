@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "space-agent"
+version = "0.1.0"
+description = "Turn a SIMULATED NASA Astrobee free-flyer into a safety-checked agent: plain language in, allowlisted commands out, every call logged. Simulation only."
+requires-python = ">=3.10"
+dependencies = []  # standard library only
+license = { file = "LICENSE" }
+readme = "README.md"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+space-agent = "space_agent.__main__:cli"
+
+[tool.setuptools]
+packages = ["space_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

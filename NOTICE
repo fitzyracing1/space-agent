@@ -1,0 +1,10 @@
+space-agent
+Copyright (c) 2026 Joshua Almeida (fitzyracing1). All rights reserved. See LICENSE (source-available for viewing only).
+
+The concept (a simulated NASA Astrobee free-flyer turned into a safety-checked agent, in the same agent-layer style as
+telegram-agent / almeida-telegram) was described on December 13, 2026 (America/New_York).
+
+This project is independent. It is not affiliated with or endorsed by NASA. "Astrobee" is a NASA robot; the names of
+its public ROS actions and message constants are referenced for compatibility only, and no NASA source code is copied
+(nasa/astrobee is licensed under Apache-2.0). This notice records the idea and the date of this working draft. It is
+not legal advice and not a registration.
